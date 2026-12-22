@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/Alacaprophet/tutar-yaziyla/actions/workflows/ci.yml/badge.svg)](https://github.com/Alacaprophet/tutar-yaziyla/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/tutar-yaziyla)](https://pypi.org/project/tutar-yaziyla/)
-[![npm](https://img.shields.io/npm/v/tutaryaziyla)](https://www.npmjs.com/package/tutaryaziyla)
+[![npm](https://img.shields.io/npm/v/sayi-yaziyla)](https://www.npmjs.com/package/sayi-yaziyla)
 
 **Sayıyı ve para tutarını Türkçe yazıya çevirir.** Fatura, makbuz, çek, senet,
 dekont ve sözleşmelerdeki "Yalnız: Bin İki Yüz Otuz Dört Türk Lirası Elli Altı
@@ -25,7 +25,7 @@ pip install tutar-yaziyla
 ```
 
 ```bash
-npm install tutaryaziyla
+npm install sayi-yaziyla
 ```
 
 ## Kullanım
@@ -51,8 +51,8 @@ yazidan_sayiya("iki yüz elli bin üç")    # 250003
 ### JavaScript / TypeScript
 
 ```js
-import { tutarYaziyla, faturaYaziyla, sayiYaziyla, yazidanSayiya } from 'tutaryaziyla';
-// const { tutarYaziyla } = require('tutaryaziyla');
+import { tutarYaziyla, faturaYaziyla, sayiYaziyla, yazidanSayiya } from 'sayi-yaziyla';
+// const { tutarYaziyla } = require('sayi-yaziyla');
 
 tutarYaziyla('1.234,56');
 // 'bin iki yüz otuz dört Türk lirası elli altı kuruş'
@@ -114,7 +114,7 @@ gösterimdir. Mevzuat yorumu için mali müşavirinize danışın; bu paket sade
 metni üretir.
 
 **JavaScript'te sayıyı Türkçe yazıya çevirme**
-`npm install tutaryaziyla`, sonra `sayiYaziyla(1234)` ya da
+`npm install sayi-yaziyla`, sonra `sayiYaziyla(1234)` ya da
 `tutarYaziyla(1234.56)`. Tarayıcıda da çalışır, bağımlılığı yoktur.
 
 **num2words varken neden bu paket?**
@@ -145,7 +145,7 @@ JavaScript/TypeScript, zero dependencies, identical output in both.
 
 ```bash
 pip install tutar-yaziyla    # Python
-npm install tutaryaziyla     # JavaScript
+npm install sayi-yaziyla     # JavaScript
 ```
 
 Handles Turkish casing rules (i/İ, ı/I), half-up rounding of float amounts,

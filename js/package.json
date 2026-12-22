@@ -1,5 +1,5 @@
 {
-  "name": "tutaryaziyla",
+  "name": "sayi-yaziyla",
   "version": "0.1.0",
   "description": "Sayıyı ve para tutarını Türkçe yazıya çevirir (fatura, makbuz, çek, senet). Yazıdan sayıya da çevirir.",
   "main": "index.js",

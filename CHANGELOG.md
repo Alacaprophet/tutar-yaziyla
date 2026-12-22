@@ -14,4 +14,4 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr-TR/1.1.0/) ve
 - `yazidan_sayiya`: yazıyla sayıyı tam sayıya çevirme
 - Türkçe büyük/küçük harf yardımcıları (`tr_buyuk`, `tr_baslik`)
 - Türk sayı yazımı ("1.234,56") desteği
-- JavaScript/TypeScript sürümü (BigInt destekli), Python ile parity testi
+- JavaScript/TypeScript sürümü (BigInt destekli; npm'de `sayi-yaziyla` adıyla), Python ile parity testi
